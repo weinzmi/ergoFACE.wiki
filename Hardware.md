@@ -3,7 +3,7 @@ the information and documentation needed to start this project can be looked up 
 
 * [Technical fundamentals](http://www.daum-electronic.de/de/download/ser-bike/antrieb-technischer-aufbau.pdf)
 
-##Approach
+## Approach
 even dough the DAUM has a serial (RS232) connector integrated in the cockpit, the aim of this project is to disconnect the cockpit and instead run the logic and do the signal processing inside the ergoFACE.
 This requires the ergoFACE to have the minimum functional requirements to be implemented.
 

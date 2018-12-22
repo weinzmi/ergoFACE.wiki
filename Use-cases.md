@@ -12,7 +12,7 @@ Usecases are following the documentation rules below:
 | Basic Flow	| The basic flow should be the events of the use case when everything is perfect; there are no errors, no exceptions. This is the "happy day scenario". The exceptions will be handled in the "Alternate Flows" section. |
 | Alternate Flows|	The most significant alternatives and exceptions |
 
-# 001 - 150W fixed power training
+# UC001 - 150W fixed power training
 | Use Case Element   | Description |
 | ------------- | ------------- |
 | Use Case Number| 001 |
@@ -24,3 +24,16 @@ Usecases are following the documentation rules below:
 | Trigger	| Training |
 | Basic Flow	| switch on DAUM & ergoFACE, use the mobile device to browse to the webserver of ergoFACE, set set point value for wattage to 150w and apply, star pedaling, training for 5min with variable cadence, stop pedaling, turn off DAUM & ergoFACE |
 | Alternate Flows | during training, drop cedance to 0 and start pedaling again |
+
+# UC002 - save and view training session
+| Use Case Element   | Description |
+| ------------- | ------------- |
+| Use Case Number| 002 |
+| Application	| ergoFace usage and training |
+| Use Case Name	| save the training session of UC001 and view it afterwards |
+| Use Case Description	| same as UC001, but befor the person switches off the DAUM and ergoFACE, the person is "saving" the training session, waiting for confirmation of saving, switching off the DAUM and ergoFACE, switches on ergoFACE again (not the DAUM), reconnects to webserver, browses to saved trainings and open the saved training, views it. |
+| Primary Actor	| any person |
+| Precondition	| see UC001 |
+| Trigger	| Training |
+| Basic Flow	| TBD |
+| Alternate Flows | TBD |

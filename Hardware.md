@@ -1,4 +1,7 @@
 # DAUM - Ergobike 8008 TRS
+
+<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_complete.jpg width="300">
+
 the information and documentation needed to start this project can be looked up on the internet. Thanks to a great documentation from the company DAUM, there are lots of helpful support files, hints, tips & tricks.
 
 * [Technical fundamentals](http://www.daum-electronic.de/de/download/ser-bike/antrieb-technischer-aufbau.pdf)
@@ -15,10 +18,13 @@ This requires the ergoFACE to have the minimum functional requirements to be imp
 ## Technical fundamentals
 the construction of the DAUM makes it possible to have a plug&play kind of **approach** when connecting the ergoFACE, due to the connector plug in the signal cable.
 ### Cockpit
+
+<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_cockpit.jpg width="300">
+
 is for control and visualization of the actual and set point values - not going deeper into detail
 it is connected to the **drive train** via a 4-wire cable
 ### Drive train
-the drive train sends and receives **analog signals ** to and from the cockpit.
+the drive train sends and receives **analog signals** to and from the cockpit.
 ### Analog Signals / Cable
 - GREEN - +5V; supply voltage
 - BROWN - GND; Ground

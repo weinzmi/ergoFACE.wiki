@@ -1,6 +1,6 @@
 # ergoFACE
 Hardware interface for DAUM Ergobike 8008
--
+
 first idea 22.12.2018; Michael Weinzinger
 
 ## Overview

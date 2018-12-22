@@ -31,10 +31,9 @@ or even complete disassembly of the cockpit unit and replace it permanent with a
 
 ## Specifications
 
-- Hardware
-  - Raspberry Pi 3
+- [Hardware](https://github.com/weinzmi/ergoFACE/wiki/Hardware)
 
-- Software
+- [Software](https://github.com/weinzmi/ergoFACE/wiki/Software)
 		
 ## Milestones
 - [ ] Analog simulation of the SET POINT values for the DAUM

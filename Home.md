@@ -1,5 +1,7 @@
 # ergoFACE
-Hardware interface for DAUM Ergobike 8008
+Hardware interface for DAUM Ergobike 8008 TRS
+
+<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="300">
 
 first idea 22.12.2018; Michael Weinzinger
 

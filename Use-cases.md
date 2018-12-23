@@ -25,6 +25,8 @@ Usecases are following the documentation rules below:
 | Basic Flow	| switch on DAUM & ergoFACE, use the mobile device to browse to the webserver of ergoFACE, set set point value for wattage to 150w and apply, star pedaling, training for 5min with variable cadence, stop pedaling, turn off DAUM & ergoFACE |
 | Alternate Flows | during training, drop cedance to 0 and start pedaling again |
 
+![Basic State Diagram - Use case 001](https://www.lucidchart.com/publicSegments/view/f2b84c85-14b3-4cc9-9750-5fc9ba1c026c/image.png)
+
 # UC002 - save and view training session
 | Use Case Element   | Description |
 | ------------- | ------------- |

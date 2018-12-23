@@ -2,14 +2,15 @@
 ## first sketch of idea
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="300">
 
-## first board and schematics
-coming soon
+
 
 
 # Hardware
-## Raspberry Pi 3b
-### GPIOs
-#### PWM - Pulse with modulation
+## first board and schematics
+<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/ergoFACE_prototype_concept_Steckplatine.png width="300">
+
+## GPIOs
+### PWM - Pulse with modulation
 <img src=https://i.stack.imgur.com/nwFja.png width="300">
 
 details on PWM:
@@ -32,3 +33,6 @@ has to fit to the female/male connector cable from the DAUM drive drain and has 
 the connector seems like a MOLEX connector type
 
 [3901-3043 - Crimpgehäuse 4P - Molex](https://www.distrelec.at/de/crimpgehaeuse-4p-molex-3901-3043/p/14402006)
+
+# Software
+coming soon

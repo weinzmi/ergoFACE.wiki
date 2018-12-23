@@ -8,6 +8,7 @@ coming soon
 - Simulation
   - Traingin programs
   - GPIO output
+  - Finite state machine
 
 ## MFR - minimum functional requirements; failsafe
 - low cadence brake off

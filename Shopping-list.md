@@ -1,5 +1,6 @@
-# Prototyping
-this is the shopping list for the first prototype of the ergoFACE
+# Prototype #001
+
+this is the shopping list for the first prototype [001](https://github.com/weinzmi/ergoFACE/wiki/Prototype-%23001) of the ergoFACE
 
 
 

@@ -1,1 +1,1 @@
-coming soon
+find the shopping list for this prototype [here](https://github.com/weinzmi/ergoFACE/wiki/Shopping-list/)

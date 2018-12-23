@@ -43,6 +43,10 @@ WHITE | RPM | rectangular pulse, cadence | OUTPUT |
 YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT | 
 
 # ergoFACE
+
+<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="300">
+
+
 ## Raspberry Pi 3b
 ### GPIOs
 #### PWM - Pulse with modulation

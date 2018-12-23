@@ -35,19 +35,20 @@ the drive train sends and receives **analog signals** to and from the cockpit.
 
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_signal_cable.jpg width="300">
 
-- GREEN - +5V; supply voltage
-- BROWN - GND; Ground
-- WHITE - RPM; rectangular pulse, cadence
-- YELLOW - Brake; pulse width modulated brake signal for the electro magnetic brake
+Color | Signal| Desc. | Drive Train |
+--- | --- | --- | --- |
+GREEN | +5V | supply voltage  | INPUT | 
+BROWN | GND | ground | INPUT | 
+WHITE | RPM | rectangular pulse, cadence | OUTPUT | 
+YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT | 
 
 # ergoFACE
 ## Raspberry Pi 3b
 ### GPIOs
 #### PWM - Pulse with modulation
 <img src=https://camo.githubusercontent.com/3dfdee736ba2e5d09602f79a9127a5af1ed23144/687474703a2f2f692e696d6775722e636f6d2f566c77593944782e6a7067 width="300">
-by
 
-basics on PWM can be found here:
+details on PWM:
 [PWM I O](https://github.com/UWARG/PICpilot/wiki/PWM-I-O)
 
 the GPIOs will be used to receive and send the analog signals via the connection cable

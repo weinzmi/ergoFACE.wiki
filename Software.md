@@ -5,7 +5,7 @@ coming soon
 - Datalogging
 - GPIO control
 
-## MFR - minimum functional requirements; Hardware point of view
+## MFR - minimum functional requirements; failsafe
 - low cadence brake off
 - 0 cadence brake off
 - TBD

@@ -59,6 +59,8 @@ YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT |
 #### RPM-independence
 the DAUM has a independence at some RPM/Watt ratios, these are listed in the table below. For intapretation, e.g.: at 75W, you have to apply a minimum of 40 RPM, but if you exceed 100RPM, the power is not applied correct anymore.
  
+[CSV table for cadence independence](https://github.com/weinzmi/ergoFACE/blob/master/docs/ergoFACE%20-%20RPM%20independence.xlsx)
+
 RPM | Wattage |	Wattage  | 
 --- | --- | --- |
 1/min	 | min	 | max |

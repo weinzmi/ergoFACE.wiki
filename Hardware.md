@@ -56,6 +56,28 @@ BROWN | GND | ground | INPUT |
 WHITE | RPM | rectangular pulse, cadence | OUTPUT | 
 YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT | 
 
-
+#### RPM-independence
+the DAUM has a independence at some RPM/Watt ratios, these are listed in the table below. For intapretation, e.g.: at 75W, you have to apply a minimum of 40 RPM, but if you exceed 100RPM, the power is not applied correct anymore.
+ 
+RPM | Wattage |	Wattage  | 
+--- | --- | --- |
+1/min	 | min	 | max |
+160	 | 100	 | 800 |
+150	 | 100	 | 800 |
+140	 | 100	 | 750 |
+130	 | 100	 | 700 |
+120	 | 100	 | 650 |
+110	 | 100	 | 575 |
+100	 | 50	 | 500 |
+90	 | 50	 | 450 |
+80	 | 50	 | 400 |
+70	 | 50	 | 350 |
+60	 | 25	 | 250 |
+50	 | 25	 | 150 |
+40	 | 25	 | 150 |
+30	 | 0	 | 0 |
+20	 | 0	 | 0 |
+10	 | 0	 | 0 |
+0	 | 0	 | 0 |
 
 

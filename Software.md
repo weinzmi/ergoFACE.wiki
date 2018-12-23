@@ -5,6 +5,11 @@ coming soon
 - Datalogging
 - GPIO control
 
+## MFR - minimum functional requirements; Hardware point of view
+- low cadence brake off
+- 0 cadence brake off
+- TBD
+
 # Prototyping
 
 here are the first snipsets or suits that are going to be used for prototyping.

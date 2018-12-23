@@ -1,8 +1,12 @@
 # concept
-
+## first sketch of idea
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="300">
 
+## first board and schematics
+coming soon
 
+
+# Hardware
 ## Raspberry Pi 3b
 ### GPIOs
 #### PWM - Pulse with modulation

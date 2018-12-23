@@ -11,6 +11,8 @@
 
 since the drive train board is supplied by a +5V signal, there is no need to "drive" this circuit from ergoFACE. To avoid signal problems, the GND (Ground) is connected from drive train board to the ergoFACE. The PWM signal for the electro magnetic brake will be simulated with the GPIO pin 24
 
+**#TBD if the RPi 3,3V PWM signal fits to DAUM? This has to be evaluated with the oscilloscope**
+
 ## GPIOs
 ### PWM - Pulse with modulation
 <img src=https://i.stack.imgur.com/nwFja.png width="300">

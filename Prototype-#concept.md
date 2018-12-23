@@ -39,4 +39,13 @@ the connector seems like a MOLEX connector type
 [3901-3043 - Crimpgehäuse 4P - Molex](https://www.distrelec.at/de/crimpgehaeuse-4p-molex-3901-3043/p/14402006)
 
 # Software
-coming soon
+
+[a simple test PWM test script](https://github.com/weinzmi/ergoFACE/blob/prototype-concept/build/pwm/simplePWM.py)
+
+Function | Parameter | Description |
+---- | ---- | ---- |
+p = GPIO.PWM(pin, freq) | pin – pin number/GPIO number, freq – frequency of the PWM | Creates an PWM instance and assigns it to variable p |
+p.start(dutyCycle) | dutyCycle – Starting duty cycle | Values from 0.0 to 100.0 | Starts the PWM |
+p.ChangeFrequency(freq) | freq – new Frequency in Hertz	 | Changes the frequency of the PWM |
+p.ChangeDutyCycle(dutyCycle) | dutyCycle – new duty cycle Values from 0.0 to 100.0 | Changes the duty cycle of the PWM |
+p.stop() | none | Stops the PWM | 

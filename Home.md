@@ -13,6 +13,8 @@ which allows a mobile device (smartphone, tablet) to interact with a DAUM Ergobi
 * This can be achievend by plugging in the ergoFACE with the standard signal cable (4-wire cable) from the cockpit,
 or even complete disassembly of the cockpit unit and replace it permanent with a mobild device.
 
+![Activity Diagram - ergoFACE](https://www.lucidchart.com/publicSegments/view/c64249fa-8e57-448d-aa3d-2987f8c9b913/image.png)
+
 ## Aims
 * Interaction between mobile device and DAUM
   * Capture the ACTUAL values from the DAUM on a mobile device

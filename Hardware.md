@@ -46,10 +46,10 @@ YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT |
 ## Raspberry Pi 3b
 ### GPIOs
 #### PWM - Pulse with modulation
-<img src=https://camo.githubusercontent.com/3dfdee736ba2e5d09602f79a9127a5af1ed23144/687474703a2f2f692e696d6775722e636f6d2f566c77593944782e6a7067 width="300">
+<img src=https://i.stack.imgur.com/nwFja.png width="300">
 
 details on PWM:
-[PWM I O](https://github.com/UWARG/PICpilot/wiki/PWM-I-O)
+[RPI Drive servo by PWM (wiringpi / C programming)](https://www.raspberrypi.org/forums/viewtopic.php?t=182804)
 
 the GPIOs will be used to receive and send the analog signals via the connection cable
 ### WiFi
@@ -64,5 +64,9 @@ Hot spot mode will be used, if there is no other wifi available. The ergoFACE wi
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_signal_cable_connector.jpg width="300">
 
 has to fit to the female/male connector cable from the DAUM drive drain and has to fit to the specification of the **Analog Signals / Cable**
+
+the connector seems like a MOLEX connector type
+
+[3901-3043 - Crimpgehäuse 4P - Molex](https://www.distrelec.at/de/crimpgehaeuse-4p-molex-3901-3043/p/14402006)
 
 

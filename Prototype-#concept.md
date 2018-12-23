@@ -9,6 +9,8 @@
 ## first board and schematics
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/ergoFACE_prototype_concept_Steckplatine.png width="300">
 
+since the drive train board is supplied by a +5V signal, there is no need to "drive" this circuit from ergoFACE. To avoid signal problems, the GND (Ground) is connected from drive train board to the ergoFACE. The PWM signal for the electro magnetic brake will be simulated with the GPIO pin 24
+
 ## GPIOs
 ### PWM - Pulse with modulation
 <img src=https://i.stack.imgur.com/nwFja.png width="300">

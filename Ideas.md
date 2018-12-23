@@ -1,0 +1,7 @@
+ideas are not ready to be described in a [usecase](https://github.com/weinzmi/ergoFACE/wiki/Use-cases) yet, but will be kept in mind when it comes to requirements.
+
+* ## dynamic van/ventilator 
+  - use [ergoFACE](https://github.com/weinzmi/ergoFACE/wiki/Hardware#ergoface)to adjust the speed of an external van/ventilator for cooling or simulating ambient condition
+  - variable van speed proportional to calculated speed or wattage send to [DAUM](https://github.com/weinzmi/ergoFACE/wiki/Hardware#daum---ergobike-8008-trs)
+* ## plugin for [zwift](https://zwift.com/)
+  - use BT to transmit the [signals](https://github.com/weinzmi/ergoFACE/wiki/Hardware#analog-signals--cable) to another device which is capable of running [zwift](https://zwift.com/)

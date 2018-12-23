@@ -3,7 +3,11 @@ coming soon
 # Requirements
 - Webserver
 - Datalogging
-- GPIO control
+  - Session based recording
+    - GPIOs
+- Simulation
+  - Traingin programs
+  - GPIO output
 
 ## MFR - minimum functional requirements; failsafe
 - low cadence brake off

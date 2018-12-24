@@ -9,3 +9,7 @@ coming soon
 # Software
 
 coming soon
+
+## first state machine
+the state machine is not equal to the state diagram shown above. Still work in progress. 
+https://github.com/weinzmi/ergoFACE/blob/prototype-concept/src/transitions/test/prototype001.py

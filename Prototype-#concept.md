@@ -39,6 +39,10 @@ the connector seems like a MOLEX connector type
 [3901-3043 - Crimpgehäuse 4P - Molex](https://www.distrelec.at/de/crimpgehaeuse-4p-molex-3901-3043/p/14402006)
 
 # Software
+## Virtual Raspberry Pi
+setting up Raspberry Pi desktop image on virtual box for testing github connection and first code
+- https://www.raspberrypi.org/downloads/raspberry-pi-desktop
+
 ## GPIO
 [a simple test PWM test script](https://github.com/weinzmi/ergoFACE/blob/prototype-concept/build/pwm/simplePWM.py)
 

@@ -8,12 +8,7 @@
 
 # Prototyping
 
-here are the first snipsets or suits that are going to be used for prototyping.
-
-Prototype ID | Description | 
---- | --- |
-[concept](https://github.com/weinzmi/ergoFACE/wiki/Prototype-%23concept)| idea and concept, just virtual, no circuits or code yet |
-[001](https://github.com/weinzmi/ergoFACE/wiki/Prototype-%23001)| coming soon|
+https://github.com/weinzmi/ergoFACE/wiki/Prototype-concept
 
 # Prerequisites
 ## DAUM - Ergobike 8008 TRS

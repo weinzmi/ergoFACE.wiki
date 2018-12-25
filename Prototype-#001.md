@@ -28,7 +28,7 @@ pip install transitions[diagrams]  # ... or install transitions with 'diagrams' 
 ![Basic State Diagram - prototype 001](https://github.com/weinzmi/ergoFACE/blob/prototype-concept/images/wiki/Basic%20State%20Diagram%20-%20prototype%20001.png)
 
 ### Code
-this code is the result of theorethical thoughts and lessons learned by reading the transitions readme and exemaples:
+this code is the result of theorethical thoughts and lessons learned by transitions readme and examples:
 https://github.com/pytransitions/transitions#quickstart
 
 ```python

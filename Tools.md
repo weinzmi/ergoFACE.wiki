@@ -15,4 +15,11 @@ Tools used for this project
 <img src=https://theme.zdassets.com/theme_assets/201415/9e4cbaf5ef33fe36b705efccd838832ad758ecac.png width="200">
 
 > Lucidchart provides an intuitive and collaborative diagramming solution for your entire organization. Our focus on quality, security, and affordability makes the decision easy. See what Lucidchart can do for you.
+
+## Environment
+* [virtualbox](https://www.virtualbox.org/)
+<img src=https://www.virtualbox.org/graphics/vboxlogodown.png width="200">
+
+> VirtualBox is a powerful x86 and AMD64/Intel64 virtualization product for enterprise as well as home use.
+
 # Hardware

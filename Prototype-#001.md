@@ -31,6 +31,14 @@ https://github.com/pytransitions/transitions#-diagrams
 pip install pygraphviz  # install pygraphviz manually...
 pip install transitions[diagrams]  # ... or install transitions with 'diagrams' extras
 ```
+if this fails, try:
+```
+sudo apt-get install python-dev graphviz libgraphviz-dev pkg-config
+```
+then
+```
+sudo pip install pygraphviz
+```
 
 ## first state machine
 ### Diagram

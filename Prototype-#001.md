@@ -1,6 +1,15 @@
 find the shopping list for this prototype [here](https://github.com/weinzmi/ergoFACE/wiki/Shopping-list/)
 
 # Hardware
+## Connector
+<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_signal_cable_connector.jpg width="300">
+
+has to fit to the female/male connector cable from the DAUM drive drain and has to fit to the specification of the **Analog Signals / Cable**
+
+the connector seems like a MOLEX connector type
+
+[3901-3043 - Crimpgehäuse 4P - Molex](https://www.distrelec.at/de/crimpgehaeuse-4p-molex-3901-3043/p/14402006)
+
 
 # Software
 ## Installation

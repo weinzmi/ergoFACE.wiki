@@ -7,4 +7,4 @@ One row equals 15 seconds, this would mean, that the cycle time would have to be
 ## advanced
 
 Define per row the duration in seconds and the wattage to be applied 
-
+The wattage values are absolute values, and during training, there can be applied an offset(+/-) wattage at any time

@@ -38,3 +38,7 @@ or even complete disassembly of the cockpit unit and replace it permanent with a
 - [Hardware](https://github.com/weinzmi/ergoFACE/wiki/Hardware)
 
 - [Software](https://github.com/weinzmi/ergoFACE/wiki/Software)
+
+- [Use cases](https://github.com/weinzmi/ergoFACE/wiki/Use-cases)
+
+- [Ideas](https://github.com/weinzmi/ergoFACE/wiki/Ideas)

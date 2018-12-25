@@ -1,3 +1,11 @@
+## Milestones
+- [ ] Reverse engineering of signals
+- [ ] Analog simulation of SET POINT values
+- [ ] safety/fail-safe compliance
+- [ ] WATT program simulation
+- [ ] Read / write values per webserver
+- [ ] Logging of training data
+
 # concept
 ## first sketch of idea
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="300">

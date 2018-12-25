@@ -11,6 +11,9 @@ Program11:
          ...
 ```
 
+watt programs can be found here:
+https://github.com/weinzmi/ergoFACE/tree/prototype-concept/src/wattprograms
+
 ## Watt set points
 
 Define per sequence, duration in seconds and watt.

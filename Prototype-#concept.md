@@ -38,6 +38,9 @@ setting up Raspberry Pi desktop image on virtual box for testing github connecti
 - https://webnist.de/wie-man-raspberry-pi-desktop-unter-virtualbox-einrichtet/
 - https://www.raspberrypi.org/downloads/raspberry-pi-desktop
 
+## GIT
+git clone -b prototype-concept https://github.com/weinzmi/ergoFACE.git
+
 ## GPIO
 [a simple test PWM test script](https://github.com/weinzmi/ergoFACE/blob/prototype-concept/build/pwm/simplePWM.py)
 

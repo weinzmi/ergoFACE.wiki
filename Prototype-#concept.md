@@ -35,6 +35,7 @@ the connector will just be unplugged and bridged with cable extensions.
 # Software
 ## Virtual Raspberry Pi
 setting up Raspberry Pi desktop image on virtual box for testing github connection and first code
+- https://webnist.de/wie-man-raspberry-pi-desktop-unter-virtualbox-einrichtet/
 - https://www.raspberrypi.org/downloads/raspberry-pi-desktop
 
 ## GPIO

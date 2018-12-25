@@ -97,7 +97,7 @@ p.ChangeDutyCycle(dutyCycle) | dutyCycle – new duty cycle Values from 0.0 to 1
 p.stop() | none | Stops the PWM | 
 
 ## State machine
-### Diagram
+### Design
 ![Basic State Diagram - prototype 001](https://github.com/weinzmi/ergoFACE/blob/prototype-concept/images/wiki/Basic%20State%20Diagram%20-%20prototype%20001.png)
 
 ### Code

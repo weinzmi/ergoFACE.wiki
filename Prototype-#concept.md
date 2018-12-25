@@ -51,9 +51,3 @@ p.start(dutyCycle) | dutyCycle – Starting duty cycle | Values from 0.0 to 100.
 p.ChangeFrequency(freq) | freq – new Frequency in Hertz	 | Changes the frequency of the PWM |
 p.ChangeDutyCycle(dutyCycle) | dutyCycle – new duty cycle Values from 0.0 to 100.0 | Changes the duty cycle of the PWM |
 p.stop() | none | Stops the PWM | 
-
-## State machine
-to structure the procedures an restrict to specific use cases, I would like to use a state machine.
-
-here are some projects that are considured:
-- [Transitions](https://github.com/pytransitions/transitions)

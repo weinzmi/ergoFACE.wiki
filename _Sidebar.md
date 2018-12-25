@@ -7,4 +7,3 @@
 * [Prototype-concept](https://github.com/weinzmi/ergoFACE/wiki/Prototype-concept)
 
 * [Tools](https://github.com/weinzmi/ergoFACE/wiki/Tools)
-* [Shopping list](https://github.com/weinzmi/ergoFACE/wiki/Shopping-list)

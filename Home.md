@@ -38,8 +38,3 @@ or even complete disassembly of the cockpit unit and replace it permanent with a
 - [Hardware](https://github.com/weinzmi/ergoFACE/wiki/Hardware)
 
 - [Software](https://github.com/weinzmi/ergoFACE/wiki/Software)
-		
-## Milestones
-- [ ] Analog simulation of the SET POINT values for the DAUM
-- [ ] Represent ACTUAL and SET POINT values on a web server
-- [ ] WATT workout simulation

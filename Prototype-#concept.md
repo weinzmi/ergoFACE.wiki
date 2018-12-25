@@ -15,8 +15,6 @@ since the drive train board is supplied by a +5V signal, there is no need to "dr
 
 ## GPIOs
 ### PWM - Pulse with modulation
-<img src=https://i.stack.imgur.com/nwFja.png width="300">
-
 details on PWM:
 [RPI Drive servo by PWM (wiringpi / C programming)](https://www.raspberrypi.org/forums/viewtopic.php?t=182804)
 
@@ -32,11 +30,7 @@ Hot spot mode will be used, if there is no other wifi available. The ergoFACE wi
 ## Connector
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_signal_cable_connector.jpg width="300">
 
-has to fit to the female/male connector cable from the DAUM drive drain and has to fit to the specification of the **Analog Signals / Cable**
-
-the connector seems like a MOLEX connector type
-
-[3901-3043 - Crimpgehäuse 4P - Molex](https://www.distrelec.at/de/crimpgehaeuse-4p-molex-3901-3043/p/14402006)
+the connector will just be unplugged and bridged with cable extensions.
 
 # Software
 ## Virtual Raspberry Pi

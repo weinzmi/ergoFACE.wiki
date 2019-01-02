@@ -19,10 +19,13 @@ coming soon
 
 https://github.com/weinzmi/ergoFACE/wiki/Prototype-concept
 
-## candidates that fullfil the requirements:
-- [ ] https://mydevices.com/cayenne/features/
+## Fullstack approach:
+- python
+- django
+- sqlite
+- node.js
+- HTML
+- css
 
 
-## cayenne
-https://mydevices.com/cayenne/features/
-- [ ] GPIO
+

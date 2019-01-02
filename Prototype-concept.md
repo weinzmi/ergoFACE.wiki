@@ -2,7 +2,7 @@
 - [ ] Reverse engineering of signals
 - [ ] Analog simulation of SET POINT values
 - [ ] safety/fail-safe compliance
-- [ ] WATT program simulation
+- [x] WATT program simulation
 - [ ] Read / write values per webserver
 - [ ] Logging of training data
 

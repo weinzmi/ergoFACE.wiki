@@ -16,10 +16,14 @@ Tools used for this project
 
 > Lucidchart provides an intuitive and collaborative diagramming solution for your entire organization. Our focus on quality, security, and affordability makes the decision easy. See what Lucidchart can do for you.
 
-## Environment
-* [virtualbox](https://www.virtualbox.org/)
-<img src=https://www.virtualbox.org/graphics/vboxlogodown.png width="200">
+## Coding
+* [atom](https://atom.io/)
+<img src=https://upload.wikimedia.org/wikipedia/commons/8/80/Atom_editor_logo.svg width="50">
 
-> VirtualBox is a powerful x86 and AMD64/Intel64 virtualization product for enterprise as well as home use.
+> A hackable text editor for the 21st Century
 
 # Hardware
+* [Raspberry Pi](https://www.raspberrypi.org)
+<img src=https://upload.wikimedia.org/wikipedia/de/c/cb/Raspberry_Pi_Logo.svg width="50">
+
+> A small and affordable computer that you can use to learn programming

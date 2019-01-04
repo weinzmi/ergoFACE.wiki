@@ -21,7 +21,7 @@
 ## MFR - minimum functional requirements; failsafe
 - [ ] low cadence reduction of wattage and bouncing back as soon as cadence is ok
 - [x] 0 cadence brake off
-- [ ] TBD
+- [ ] ERROR handling
 
 # Prototyping
 

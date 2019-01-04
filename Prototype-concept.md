@@ -4,7 +4,7 @@
 - [ ] safety/fail-safe compliance
 - [x] WATT program simulation
 - [ ] Read / write values per webserver
-- [ ] Logging of training data
+- [x] Logging of training data
 
 # concept
 ## first sketch of idea

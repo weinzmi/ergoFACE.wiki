@@ -14,11 +14,6 @@ https://github.com/weinzmi/ergoFACE/tree/prot
 
 
 ## Shopping list
-
-this is the shopping list for the first prototype [001](https://github.com/weinzmi/ergoFACE/wiki/Prototype-%23001) of the ergoFACE
-
-
-
 | Items         | shop          | price | comment |
 | ------------- |:-------------:| -----:|-------------|
 | DAUM Ergobike 8008 TRS | willhaben | €75 | electronics damaged !? |

@@ -1,8 +1,9 @@
 this prototype is developed in the branch "prot"
 
 https://github.com/weinzmi/ergoFACE/tree/prot
-
 ## Milestones
+<img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="150">
+
 - [ ] Reverse engineering of signals
 - [ ] Analog simulation of SET POINT values
 - [ ] safety/fail-safe compliance
@@ -10,9 +11,7 @@ https://github.com/weinzmi/ergoFACE/tree/prot
 - [ ] Read / write values per webserver
 - [x] Logging of training data
 
-# concept
-## first sketch of idea
-<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="300">
+
 
 ## Shopping list
 
@@ -35,7 +34,7 @@ this is the shopping list for the first prototype [001](https://github.com/weinz
 
 # Hardware
 ## first board and schematics
-<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/ergoFACE_prototype_concept_Steckplatine.png width="300">
+<img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/ergoFACE_prototype_concept_Steckplatine.png width="150">
 
 since the drive train board is supplied by a +5V signal, there is no need to "drive" this circuit from ergoFACE. To avoid signal problems, the GND (Ground) is connected from drive train board to the ergoFACE. The PWM signal for the electro magnetic brake will be simulated with the GPIO pin 24
 
@@ -67,8 +66,7 @@ Hot spot mode will be used, if there is no other wifi available. The ergoFACE wi
 [Setting up a Raspberry Pi as an access point in a standalone network (NAT)](https://github.com/raspberrypi/documentation/blob/master/configuration/wireless/access-point.md)
 
 ## Connector
-
-<img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_signal_cable_connector.jpg width="300">
+<img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_signal_cable_connector.jpg width="150">
 
 MOLEX connector type
 

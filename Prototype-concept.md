@@ -1,3 +1,6 @@
+this prototype is developed in the branch "prot"
+https://github.com/weinzmi/ergoFACE/tree/prot
+
 ## Milestones
 - [ ] Reverse engineering of signals
 - [ ] Analog simulation of SET POINT values
@@ -9,8 +12,6 @@
 # concept
 ## first sketch of idea
 <img src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="300">
-
-find the shopping list for this prototype [here](https://github.com/weinzmi/ergoFACE/wiki/Shopping-list/)
 
 ## Shopping list
 
@@ -45,6 +46,14 @@ details on PWM:
 [pwm.py](https://github.com/weinzmi/ergoFACE/blob/prot/src/pwm.py)
 
 the GPIOs will be used to receive and send the analog signals via the connection cable
+
+Function | Parameter | Description |
+---- | ---- | ---- |
+p = GPIO.PWM(pin, freq) | pin – pin number/GPIO number, freq – frequency of the PWM | Creates an PWM instance and assigns it to variable p |
+p.start(dutyCycle) | dutyCycle – Starting duty cycle | Values from 0.0 to 100.0 | Starts the PWM |
+p.ChangeFrequency(freq) | freq – new Frequency in Hertz	 | Changes the frequency of the PWM |
+p.ChangeDutyCycle(dutyCycle) | dutyCycle – new duty cycle Values from 0.0 to 100.0 | Changes the duty cycle of the PWM |
+p.stop() | none | Stops the PWM |
 ### WiFi
 
 #### standard
@@ -89,17 +98,7 @@ retrieving the rpm input signal
 - machine.py
 
 core of ergoFACE is the state machine
-
-## GPIO
-[a simple test PWM test script](https://github.com/weinzmi/ergoFACE/blob/prototype-concept/build/pwm/simplePWM.py)
-
-Function | Parameter | Description |
----- | ---- | ---- |
-p = GPIO.PWM(pin, freq) | pin – pin number/GPIO number, freq – frequency of the PWM | Creates an PWM instance and assigns it to variable p |
-p.start(dutyCycle) | dutyCycle – Starting duty cycle | Values from 0.0 to 100.0 | Starts the PWM |
-p.ChangeFrequency(freq) | freq – new Frequency in Hertz	 | Changes the frequency of the PWM |
-p.ChangeDutyCycle(dutyCycle) | dutyCycle – new duty cycle Values from 0.0 to 100.0 | Changes the duty cycle of the PWM |
-p.stop() | none | Stops the PWM | 
+ 
 
 ## State machine
 ### first -  basic design / concept

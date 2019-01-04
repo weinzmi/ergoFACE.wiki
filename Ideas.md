@@ -8,5 +8,11 @@ use [ergoFACE](https://github.com/weinzmi/ergoFACE/wiki/Hardware#ergoface)to adj
 variable van speed proportional to calculated speed or wattage send to [DAUM](https://github.com/weinzmi/ergoFACE/wiki/Hardware#daum---ergobike-8008-trs)
 * ## plugin for [zwift](https://zwift.com/)
 use BT to transmit the [signals](https://github.com/weinzmi/ergoFACE/wiki/Hardware#analog-signals--cable) to another device which is capable of running [zwift](https://zwift.com/)
+
+the following projects inspired me to use ANT+ and the Zwift app, instead of using the API:
+
+* https://www.johannesbader.ch/2014/06/track-your-heartrate-on-raspberry-pi-with-ant/
+* https://www.instructables.com/id/Using-Zwift-With-Nearly-Any-Fitness-Device/
+
 * ## 8-bit sound at start-up of ergoface
 create a new start-up sound, e.g.: super mario theme :)

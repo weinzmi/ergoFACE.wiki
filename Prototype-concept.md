@@ -33,7 +33,10 @@ https://github.com/weinzmi/ergoFACE/tree/prot
 
 since the drive train board is supplied by a +5V signal, there is no need to "drive" this circuit from ergoFACE. To avoid signal problems, the GND (Ground) is connected from drive train board to the ergoFACE. The PWM signal for the electro magnetic brake will be simulated with the GPIO 18 (PIN12) and a LED
 
-**#TBD if the RPi 3,3V PWM signal fits to DAUM? This has to be evaluated with the oscilloscope**
+**for specifications on signals, see [Hardware](https://github.com/weinzmi/ergoFACE/wiki/Hardware#analog-signals--cable)**
+the detection of RPM signal should work out of the box with 3,3V input of RPi. For the PWM signal, there has to be a voltage devider to scale down the 3,3V of RPi to the 2,5V of DAUM.
+
+with 2 resistors, R1=100kOhm, R2=220kOhm, the output voltage of GPIO can be scaled down to 2,27V. Find a voltage devider tool here: https://www.electronicsplanet.ch/Spannungsteiler/spannungsteiler-berechnen.php
 
 ## GPIOs
 ### PWM - Pulse with modulation

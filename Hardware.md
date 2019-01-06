@@ -23,7 +23,7 @@ This requires the ergoFACE to have the minimum functional requirements to be imp
 
 
 ### Technical fundamentals
-<img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_cockpit.jpg width="150"><img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_drive_train.jpg width="150"><img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_drive_train_brake_magnet.jpg width="150"><img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_signal_cable.jpg width="150">
+<img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_cockpit.jpg width="150"><img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_drive_train.jpg width="150"><img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/DAUM_drive_train_brake_magnet.jpg width="150">
 the construction of the DAUM makes it possible to have a plug&play kind of **approach** when connecting the ergoFACE, due to the connector plug in the signal cable.
 
 #### Cockpit

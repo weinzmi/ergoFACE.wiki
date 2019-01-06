@@ -40,12 +40,16 @@ the drive train sends and receives **analog signals** to and from the cockpit.
 
 #### Analog Signals / Cable
 
-Color | Signal| Desc. | Drive Train |
---- | --- | --- | --- |
-GREEN | +5V | supply voltage  | INPUT | 
-BROWN | GND | ground | INPUT | 
-WHITE | RPM | rectangular pulse, cadence | OUTPUT | 
-YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT | 
+Color | Signal| Desc. | Drive Train | Specification
+--- | --- | --- | --- | --- |
+GREEN | +5V | supply voltage  | INPUT | 5V / DC |
+BROWN | GND | ground | INPUT | 0V DC |
+WHITE | RPM | rectangular pulse, cadence | OUTPUT | 2,5Vpp / 2ms pulse |
+YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT | 1,5Vpp / 61,5Hz |
+
+### Signal evaluation
+<img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20-%20oscilloscope%20setup.jpg width="300"><img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20-%20oscilloscope%20PWM.jpg width="300">
+
 
 #### RPM Signal
 <img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20signal%20engineering%20-%20RPM.png width="700">

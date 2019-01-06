@@ -47,6 +47,13 @@ BROWN | GND | ground | INPUT |
 WHITE | RPM | rectangular pulse, cadence | OUTPUT | 
 YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT | 
 
+#### RPM Signal
+<object data="https://github.com/weinzmi/ergoFACE/blob/prot/docs/ergoFACE%20signal%20engineering%20-%20RPM.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="https://github.com/weinzmi/ergoFACE/blob/prot/docs/ergoFACE%20signal%20engineering%20-%20RPM.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="http://yoursite.com/the.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
+
 #### RPM-independence
 the DAUM has a independence at some RPM/Watt ratios, these are listed in the table below. For intapretation, e.g.: at 75W, you have to apply a minimum of 40 RPM, but if you exceed 100RPM, the power is not applied correct anymore.
  

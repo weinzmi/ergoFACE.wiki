@@ -4,7 +4,7 @@ https://github.com/weinzmi/ergoFACE/tree/prot
 ## Milestones
 <img align="right" src=https://github.com/weinzmi/ergoFACE/blob/master/images/wiki/EF_first_sketsh.jpg width="150">
 
-- [ ] Reverse engineering of signals
+- [x] Reverse engineering of signals
 - [ ] Analog simulation of SET POINT values
 - [ ] safety/fail-safe compliance
 - [x] WATT program simulation

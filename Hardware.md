@@ -54,7 +54,14 @@ YELLOW | BRK | PWM brake signal for electro magnetic brake | INPUT |
 <img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20signal%20engineering%20-%20PWM.png width="700">
 
 #### Cadence curves - Power / PWM
-<img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20signal%20engineering%20-%20Cadence%20curves.png width="700">
+<img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20signal%20engineering%20-%20Cadence%20curves_1.png width="700">
+
+#### PWM model simulation
+<img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20signal%20engineering%20-%20PWM%20model%20simulation.png width="700">
+
+#### Duty cycle simulation
+<img src=https://github.com/weinzmi/ergoFACE/blob/prot/images/wiki/ergoFACE%20signal%20engineering%20-%20Duty%20cycle%20simulation.png width="700">
+
 
 #### RPM-independence
 the DAUM has a independence at some RPM/Watt ratios, these are listed in the table below. For intapretation, e.g.: at 75W, you have to apply a minimum of 40 RPM, but if you exceed 100RPM, the power is not applied correct anymore.

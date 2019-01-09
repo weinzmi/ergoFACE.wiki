@@ -22,6 +22,11 @@ Tools used for this project
 
 > A hackable text editor for the 21st Century
 
+* [anaconda](https://www.anaconda.com/)
+<img src=https://www.anaconda.com/wp-content/themes/anaconda/images/logo-dark.png hight="50">
+
+> With over 6 million users, the open source Anaconda Distribution is the fastest and easiest way to do Python and R data science and machine learning on Linux, Windows, and Mac OS X. It's the industry standard for developing, testing, and training on a single machine.
+
 # Hardware
 * [Raspberry Pi](https://www.raspberrypi.org)
 <img src=https://upload.wikimedia.org/wikipedia/de/c/cb/Raspberry_Pi_Logo.svg width="50">
